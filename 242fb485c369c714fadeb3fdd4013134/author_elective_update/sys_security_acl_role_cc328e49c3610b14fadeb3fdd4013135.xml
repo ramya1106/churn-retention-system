@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="DELETE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-16 14:49:11</sys_created_on>
+        <sys_id>cc328e49c3610b14fadeb3fdd4013135</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_2058157_churn_0_customer.x_2058157_churn_0.user</sys_name>
+        <sys_package display_value="Churn Retention" source="x_2058157_churn_0">242fb485c369c714fadeb3fdd4013134</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Churn Retention">242fb485c369c714fadeb3fdd4013134</sys_scope>
+        <sys_security_acl display_value="x_2058157_churn_0_customer">44328e49c3610b14fadeb3fdd4013124</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_cc328e49c3610b14fadeb3fdd4013135</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-16 14:49:11</sys_updated_on>
+        <sys_user_role display_value="x_2058157_churn_0.user" name="x_2058157_churn_0.user">782ff485c369c714fadeb3fdd40131fb</sys_user_role>
+    </sys_security_acl_role>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Churn Retention">242fb485c369c714fadeb3fdd4013134</application>
+        <file_path/>
+        <instance_id>7b3ec28c3b7ce6d0a36804e0b5e45a6e</instance_id>
+        <instance_name>dev316302</instance_name>
+        <name>sys_security_acl_role_cc328e49c3610b14fadeb3fdd4013135</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role"><sys_security_acl_role action="INSERT_OR_UPDATE"><sys_class_name>sys_security_acl_role</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-06-16 14:49:11</sys_created_on><sys_id>cc328e49c3610b14fadeb3fdd4013135</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_2058157_churn_0_customer.x_2058157_churn_0.user</sys_name><sys_package display_value="Churn Retention" source="x_2058157_churn_0">242fb485c369c714fadeb3fdd4013134</sys_package><sys_policy/><sys_scope display_value="Churn Retention">242fb485c369c714fadeb3fdd4013134</sys_scope><sys_security_acl display_value="x_2058157_churn_0_customer">44328e49c3610b14fadeb3fdd4013124</sys_security_acl><sys_update_name>sys_security_acl_role_cc328e49c3610b14fadeb3fdd4013135</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-06-16 14:49:11</sys_updated_on><sys_user_role display_value="x_2058157_churn_0.user" name="x_2058157_churn_0.user">782ff485c369c714fadeb3fdd40131fb</sys_user_role></sys_security_acl_role></record_update>]]></payload>
+        <payload_hash>-1245739348</payload_hash>
+        <record_name>x_2058157_churn_0_customer.x_2058157_churn_0.user</record_name>
+        <reverted_from/>
+        <source>242ff485c369c714fadeb3fdd40131e4</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-16 14:49:11</sys_created_on>
+        <sys_id>80328e49c3610b14fadeb3fdd401313b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19ed0e8661f0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-16 14:49:11</sys_updated_on>
+        <type>Access Roles</type>
+        <update_guid>40328e49f9610b140b7c69b95447e73a</update_guid>
+        <update_guid_history>40328e49f9610b140b7c69b95447e73a:-1245739348</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="x_2058157_churn_0_customer.x_2058157_churn_0.user">d13c0e59c3618b14fadeb3fdd4013171</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-17 10:11:27</sys_created_on>
+        <sys_db_object display_value="" name="sys_security_acl_role">sys_security_acl_role</sys_db_object>
+        <sys_id>02ad25ec2f6c4d3295f64501a39550e4</sys_id>
+        <sys_metadata>cc328e49c3610b14fadeb3fdd4013135</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_2058157_churn_0_customer.x_2058157_churn_0.user</sys_name>
+        <sys_package display_value="Churn Retention" source="x_2058157_churn_0">242fb485c369c714fadeb3fdd4013134</sys_package>
+        <sys_parent display_value="x_2058157_churn_0_customer">44328e49c3610b14fadeb3fdd4013124</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Churn Retention">242fb485c369c714fadeb3fdd4013134</sys_scope>
+        <sys_scope_delete display_value="">595bf518dabc4cb0b441c2e8dac7ced1</sys_scope_delete>
+        <sys_update_name>sys_security_acl_role_cc328e49c3610b14fadeb3fdd4013135</sys_update_name>
+        <sys_update_version display_value="sys_security_acl_role_cc328e49c3610b14fadeb3fdd4013135">80328e49c3610b14fadeb3fdd401313b</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-17 10:11:27</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

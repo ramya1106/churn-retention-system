@@ -1,0 +1,1052 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=14305000,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>28100</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description>Creates retention actions and notifies account managers when churn risk exceeds threshold.</description>
+        <display_name_after_preview/>
+        <flow_priority>MEDIUM</flow_priority>
+        <generation_source/>
+        <internal_name>high_risk_customer_retention</internal_name>
+        <label_cache>[{"name":"Updated_1.current.customer_id","label":"Trigger - Record Updated➛Customer Record➛Customer ID","reference":"","reference_display":"Customer ID","type":"string","base_type":"string","parent_table_name":"x_2058157_churn_0_customer","column_name":"customer_id","choices":[{"order":0.0}],"usedInstances":{}},{"name":"Updated_1.current","label":"Trigger - Record Updated➛Customer Record","reference":"x_2058157_churn_0_customer","reference_display":"Customer","type":"reference","base_type":"reference","usedInstances":{"5fe0dec4-c690-42f9-b4c3-3bdb44b8e34b":["conditions"],"bfe71521-ed5c-4253-af9c-2502c16d74ed":["customer"]},"attributes":{}},{"name":"5fe0dec4-c690-42f9-b4c3-3bdb44b8e34b.Count","label":"1 - Look Up Records➛Count","reference_display":"Count","type":"integer","base_type":"integer","usedInstances":{"1fca6021-48c4-49d3-902d-f6f674c3c2bb":["condition"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Updated_1.current.account_manager","label":"Trigger - Record Updated➛Customer Record➛Account Manager","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"x_2058157_churn_0_customer","column_name":"account_manager","usedInstances":{"bfe71521-ed5c-4253-af9c-2502c16d74ed":["assigned_to"]}}]</label_cache>
+        <master_snapshot>e1e5c0bdc3ad0f14fadeb3fdd40131ba</master_snapshot>
+        <master_snapshot_digest/>
+        <name>High Risk Customer Retention</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id>75e504bdc3ad0f14fadeb3fdd401312e</remote_trigger_id>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>published</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 09:43:11</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>4d5f8365c3290f14fadeb3fdd4013117</sys_id>
+        <sys_mod_count>16</sys_mod_count>
+        <sys_name>High Risk Customer Retention</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Churn Retention" source="x_2058157_churn_0">242fb485c369c714fadeb3fdd4013134</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Churn Retention">242fb485c369c714fadeb3fdd4013134</sys_scope>
+        <sys_update_name>sys_hub_flow_4d5f8365c3290f14fadeb3fdd4013117</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 13:41:37</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+        <version_record>4ee504bdc3ad0f14fadeb3fdd401318e</version_record>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=4d5f8365c3290f14fadeb3fdd4013117"/>
+    <sys_variable_value action="delete_multiple" query="document_key=4d5f8365c3290f14fadeb3fdd4013117"/>
+    <sys_flow_record_trigger action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <condition table="x_2058157_churn_0_customer">churn_risk_scoreVALCHANGES^churn_risk_score&gt;=70<item endquery="false" field="churn_risk_score" goto="false" newquery="false" operator="VALCHANGES" or="false" value=""/>
+            <item endquery="false" field="churn_risk_score" goto="false" newquery="false" operator="&gt;=" or="false" value="70"/>
+        </condition>
+        <name/>
+        <on_delete>false</on_delete>
+        <on_insert>false</on_insert>
+        <on_update>true</on_update>
+        <published_version/>
+        <run_flow_in>background</run_flow_in>
+        <run_on_extended>false</run_on_extended>
+        <run_when_setting>both</run_when_setting>
+        <run_when_user_list/>
+        <run_when_user_setting>any</run_when_user_setting>
+        <sys_class_name>sys_flow_record_trigger</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 13:41:37</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>75e504bdc3ad0f14fadeb3fdd401312e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope display_value="Churn Retention">242fb485c369c714fadeb3fdd4013134</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 13:41:37</sys_updated_on>
+        <table>x_2058157_churn_0_customer</table>
+        <trigger_definition/>
+    </sys_flow_record_trigger>
+    <sys_trigger_runner_mapping action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <data>{"run_flow_in":"background","run_when_user_list":[],"run_when_setting":"both","run_when_user_setting":"any","run_on_extended":"false"}</data>
+        <identifier>4d5f8365c3290f14fadeb3fdd4013117</identifier>
+        <runner>FDTriggerRunner</runner>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 13:41:37</sys_created_on>
+        <sys_id>bde504bdc3ad0f14fadeb3fdd401312f</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 13:41:37</sys_updated_on>
+        <trigger display_value="">75e504bdc3ad0f14fadeb3fdd401312e</trigger>
+    </sys_trigger_runner_mapping>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=4d5f8365c3290f14fadeb3fdd4013117^sys_idNOT INbde504bdc3ad0f14fadeb3fdd401312f"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=4d5f8365c3290f14fadeb3fdd4013117"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=4d5f8365c3290f14fadeb3fdd4013117^sys_idNOT IN055f8365c3290f14fadeb3fdd401311c"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>4d5f8365c3290f14fadeb3fdd4013117</id>
+        <name>High Risk Customer Retention</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 09:43:11</sys_created_on>
+        <sys_id>055f8365c3290f14fadeb3fdd401311c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 09:43:11</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=055f8365c3290f14fadeb3fdd401311c"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=4d5f8365c3290f14fadeb3fdd4013117^sys_idNOT IN14cfc3e5c3e50f14fadeb3fdd40131e1,51e5c0bdc3ad0f14fadeb3fdd401312d,60cf07a5c3290f14fadeb3fdd4013191"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id,uiTypeLabel=Document ID</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="High Risk Customer Retention">4d5f8365c3290f14fadeb3fdd4013117</model>
+        <model_id>4d5f8365c3290f14fadeb3fdd4013117</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_4d5f8365c3290f14fadeb3fdd4013117</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 09:45:03</sys_created_on>
+        <sys_id>14cfc3e5c3e50f14fadeb3fdd40131e1</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Churn Retention">242fb485c369c714fadeb3fdd4013134</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 13:41:35</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=14cfc3e5c3e50f14fadeb3fdd40131e1"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>child_label=FDChangeDetails,child_name=FDChangeDetails,child_type=object,child_type_label=Object,co_type_name=FDCollection,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,pwd2droppable=true,uiType=array.object,uiTypeLabel=Array.Object</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>changed_fields</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Changed Fields</label>
+        <mandatory>false</mandatory>
+        <max_length>4000</max_length>
+        <model display_value="High Risk Customer Retention">4d5f8365c3290f14fadeb3fdd4013117</model>
+        <model_id>4d5f8365c3290f14fadeb3fdd4013117</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_4d5f8365c3290f14fadeb3fdd4013117</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 13:41:35</sys_created_on>
+        <sys_id>51e5c0bdc3ad0f14fadeb3fdd401312d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Churn Retention">242fb485c369c714fadeb3fdd4013134</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 13:41:35</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=51e5c0bdc3ad0f14fadeb3fdd401312d"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="High Risk Customer Retention">4d5f8365c3290f14fadeb3fdd4013117</model>
+        <model_id>4d5f8365c3290f14fadeb3fdd4013117</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_4d5f8365c3290f14fadeb3fdd4013117</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 09:45:04</sys_created_on>
+        <sys_id>60cf07a5c3290f14fadeb3fdd4013191</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Churn Retention">242fb485c369c714fadeb3fdd4013134</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 13:41:35</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=60cf07a5c3290f14fadeb3fdd4013191"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=4d5f8365c3290f14fadeb3fdd4013117"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=4d5f8365c3290f14fadeb3fdd4013117"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=4d5f8365c3290f14fadeb3fdd4013117^sys_idNOT INaecf47a5c3290f14fadeb3fdd4013161"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="High Risk Customer Retention">4d5f8365c3290f14fadeb3fdd4013117</flow>
+        <generation_source/>
+        <name>Updated</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 09:45:12</sys_created_on>
+        <sys_id>aecf47a5c3290f14fadeb3fdd4013161</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 13:41:35</sys_updated_on>
+        <trigger_definition display_value="Updated">bb695e60c31322002841b63b12d3aea5</trigger_definition>
+        <trigger_inputs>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</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_update</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=4d5f8365c3290f14fadeb3fdd4013117^sys_idNOT IN50b2c4f5c3ad0f14fadeb3fdd4013181,5c129fa9c3290f14fadeb3fdd4013108"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Create Record">2de05916c31332002841b63b12d3aee1</action_type>
+        <action_type_parent display_value="Create Record">02f0b88cc3c632002841b63b12d3aeff</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>2de05916c31332002841b63b12d3aee1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="High Risk Customer Retention">4d5f8365c3290f14fadeb3fdd4013117</flow>
+        <generation_source/>
+        <order>3</order>
+        <parent_ui_id>1fca6021-48c4-49d3-902d-f6f674c3c2bb</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 13:27:36</sys_created_on>
+        <sys_id>50b2c4f5c3ad0f14fadeb3fdd4013181</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="Churn Retention">242fb485c369c714fadeb3fdd4013134</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 13:49:31</sys_updated_on>
+        <ui_id>bfe71521-ed5c-4253-af9c-2502c16d74ed</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/9VVTW8aMRD9K8jnFdqFQAm3KBGnNpGSlksaLK89gCWvvfUHgSL+e8frXYLSoLZSL3BBnnljv/c8nn3eEynIlIwLyEfXxZgPi+FwkOeDyVVRjodlMRBDBnBFMqJZBYj0rFRAm0VGNkyFGNzSQT6aFKNPlK+D1TSnFjxoL42mjMc/BAvpasV287bmsUP0bjoEX0slLGgyfX7JSM0snuLBkun+XepvOStWgkLo10j6jAa/qz+MfT6t7d2nhLEi8skzAlukLwCJLJlykJGKacG8sTsy9TZgwAITD1rtjoi11B43JBG7dfInHjvJI24JqIxDyh2XtDUshZd3zLMn3Jn7YFsoXxvJwSVPBCxZUP72NJYAD3Xjb1PSyGyrjQqVvk+WkOMG3f1gJDgkAXXUGZm3MpZPa/P62LGcSd1Y0iaV4UwdV8x7K8vgI589AQUVbkQrVtdSr2htzUY2xcil6q8ULvpLZV7xUCdXup9ap4+2sv4M43dNeM6sjCq+4DZYfMiI27lbxZx704Im0h8hMknKWg002RBLuJW1j523gZbuIeseg4D8+mxjFeVbIzX9704eAg/Omwrs95DnQ7Hff6uRPAha9Hmw6Jc/HBZIFFVg0JuzMJTOTWi80mwFFsucR0gqKBYmeLSsXUZx6Oci2UVj86YEXoVa1FYaK/0uhX5/h5dA+R8Hw5/vrxsMMwlKuA8utJsKUKFXHmi64HeToU325m2ynQ7F/5oOxThvfhc0I5K4ix8RJ1+DM8Pi5RevSQKnOwcAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=50b2c4f5c3ad0f14fadeb3fdd4013181"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Look Up Records">43400a1587003300663ca1bb36cb0b4b</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>43400a1587003300663ca1bb36cb0b4b</compiled_snapshot>
+        <display_text/>
+        <flow display_value="High Risk Customer Retention">4d5f8365c3290f14fadeb3fdd4013117</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 09:55:09</sys_created_on>
+        <sys_id>5c129fa9c3290f14fadeb3fdd4013108</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_scope display_value="Churn Retention">242fb485c369c714fadeb3fdd4013134</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 13:49:31</sys_updated_on>
+        <ui_id>5fe0dec4-c690-42f9-b4c3-3bdb44b8e34b</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VW227bMAz9lczPRiA3l3Z5K1IUGNAL0HZ96TpBtuVEmGJ7kpxLg/z7KEtyssTNks4FOuzJMEmJh+Q5kp6WHou9gYeSLkIk6J2dItTpINTvdyIShGGnH4Uo7H32fC8lEwqRMhMKq0VOwTQlvKhsREZgipnMOVk8Wg9pqaz1AvZozHgsaOoNnp59LycCdlNUeIPllutQOJyElEPoPeRuPRg8NRDLzwByZCxy/1d26dAZMxFrKB3fo3NF05gChoRwSX1vQtKYqEwsKougJL5N+dowZqmC3TwdPJfsBfJ1TnRcQqGqiBpf9Ytti4w5uSCK3CtRRKoQNtSAldCPZVVm1cianlv4aOWv4190PNmOj+nmgmAF/Y5pQgquhm/LGRyb80TnNAXe5oplMHWvo+dCQu7Kz3gxSW/MLL0K4WMN2Yzn4hXOFRKaTXM9UD0hO67kfpzN7tw0Llla4rJOnkWEV39EKcHCQum+LL0kxgmjPMYs5SzVmWBsmj6U0wlkwBOS5ywd4VxkU1buCrVM2iMOP+2EZzPdCzZK2yTSlbeBWKR9CfaL0vxIBNNduIZtYLGvE45hqc2HZSRYrvCMxSOq1tldVJypGeE/6vyWcdgNqizPW/meXMghJ1Kumw00xT8L3QPTets9XA6qXFKiOIcKptQ2SnOglG10ule2vS2JmkFv8GX3/Dj65DgAguvCrWZkK1y8hsoeHWbmZcTvx8eldrRujMPRu7Ej5Aw1c4TUSXxXgkcpcFdammp/oax3FFCdYo8nvunNH9jf3Xtp9YM1z2DIWFAJLZUb7A8QQrsKCHxjPk4GB2BxMrgm89ZdBaYWoVUCkJSOysZuyuBLZbUa6Damge7H1YAbVu0N5GbW8AX0PjJp/ho42/96Q2uaRVkaM41xUwdSEUU/fStgcdz5HhVSZRMqzP9y+TWHcmiMg3ZUCOigWq12RfOWLY4T2AE1OoENN4usK9y9UbdtV3UbuIdXgyJDH1dm/8hV8043yn6SdcM1n8x2aw3N8QnqnQW9UxyNC5FiBKc5sEWXgk1Fu6K5cxGtcxfRpCZKuE4TDxbvFnyrhPK37slVLtt6cqH/88n1MS8TAMQ4MASbEcqsEGUrpzjicAprhyCptBRs7up5/gW+H4TgyRAAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=5c129fa9c3290f14fadeb3fdd4013108"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=4d5f8365c3290f14fadeb3fdd4013117"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=4d5f8365c3290f14fadeb3fdd4013117^sys_idNOT IN687a5ba9c3690f14fadeb3fdd401311b"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">a47a5ba9c3690f14fadeb3fdd401311a</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="High Risk Customer Retention">4d5f8365c3290f14fadeb3fdd4013117</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 10:31:45</sys_created_on>
+        <sys_id>687a5ba9c3690f14fadeb3fdd401311b</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="Churn Retention">242fb485c369c714fadeb3fdd4013134</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 13:41:35</sys_updated_on>
+        <ui_id>1fca6021-48c4-49d3-902d-f6f674c3c2bb</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Vy27bMBD8FYFnW9DTiH0LXAQo0CZAE+TSBgJFrmyiFKmSlB81/O9d6uEYiYMWaY+9icPd2dndAXUgunVN6+yDvrZWrBRZfH2aEKE8ht8HomgNZEGYVlw4oRWZkA2VrccOh7yCiAPLpmw2j6ZZUs2nZcbSaVryMsvKK0izMlzqVrnj8VsbRSmPMJ8L20i6f/xLGrYWkhsYJDfUoFIHhiwOL67cvoFC0hIkVrt3RqgVpguOpznNqzyOcpYmszSJouQqi8tZWsYJTylkM4wbE5dnE7gwFF8EITvSa8O9liSaENg5UBywXkWlhQmpqeLUabMnC2daBAxQfqfk/hSxFsohG/GxOyt+gmeKIh9ZATbGoL89HYthqD3M1lowuGs6bR3iaCmHHKZlW6vbvgW/DqhoK924DkRai3zQeNFexqCpul/r7Zex4I1QXYPDpdSMytOJOhxD2TqwfhsgoUaioqZNg8MpGqM3oktGLXW4kngIK6m3WNR7MKTMCw9xRjS8QfxDBz9SI3wXn5EGk3GDtrDMiGbsrStOjt1Uih+t19P3N3RS9MPAgD7tGstsYBB9nLz2etEBz4a/1YFGrsCgz5QPCHqlAeyEdTaotAncWthg2Vqn607kC7O/h+JfGL2KaBXPWXzZ6DS9ZPTgU4e8tvs4lzc8H//G8wPyR6bP8/+eP/e8l1lSK1jRvdFI51+Qd5v+yZu7L2F7D+E7LCwqefDYx/E/4C/2uHXBzqGtNt99D8/Y8RfN9+edUQYAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=4d5f8365c3290f14fadeb3fdd4013117"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=4d5f8365c3290f14fadeb3fdd4013117"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>changed_fields</element>
+        <help/>
+        <hint/>
+        <label>Changed Fields</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_4d5f8365c3290f14fadeb3fdd4013117</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 13:41:35</sys_created_on>
+        <sys_id>15e5c0bdc3ad0f14fadeb3fdd4013131</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Churn Retention" source="x_2058157_churn_0">242fb485c369c714fadeb3fdd4013134</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Churn Retention">242fb485c369c714fadeb3fdd4013134</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 13:41:35</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_4d5f8365c3290f14fadeb3fdd4013117</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 09:45:04</sys_created_on>
+        <sys_id>2ccf07a5c3290f14fadeb3fdd4013197</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Churn Retention" source="x_2058157_churn_0">242fb485c369c714fadeb3fdd4013134</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Churn Retention">242fb485c369c714fadeb3fdd4013134</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 09:45:04</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_4d5f8365c3290f14fadeb3fdd4013117</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 09:45:04</sys_created_on>
+        <sys_id>64cf07a5c3290f14fadeb3fdd401318d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Churn Retention" source="x_2058157_churn_0">242fb485c369c714fadeb3fdd4013134</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Churn Retention">242fb485c369c714fadeb3fdd4013134</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 09:45:04</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_4d5f8365c3290f14fadeb3fdd4013117"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_4d5f8365c3290f14fadeb3fdd4013117"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>28100</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description>Creates retention actions and notifies account managers when churn risk exceeds threshold.</description>
+        <flow_priority>MEDIUM</flow_priority>
+        <internal_name>high_risk_customer_retention</internal_name>
+        <label_cache>[{"name":"Updated_1.current.customer_id","label":"Trigger - Record Updated➛Customer Record➛Customer ID","reference":"","reference_display":"Customer ID","type":"string","base_type":"string","parent_table_name":"x_2058157_churn_0_customer","column_name":"customer_id","choices":[{"order":0.0}],"usedInstances":{}},{"name":"Updated_1.current","label":"Trigger - Record Updated➛Customer Record","reference":"x_2058157_churn_0_customer","reference_display":"Customer","type":"reference","base_type":"reference","usedInstances":{"5fe0dec4-c690-42f9-b4c3-3bdb44b8e34b":["conditions"],"bfe71521-ed5c-4253-af9c-2502c16d74ed":["customer"]},"attributes":{}},{"name":"5fe0dec4-c690-42f9-b4c3-3bdb44b8e34b.Count","label":"1 - Look Up Records➛Count","reference_display":"Count","type":"integer","base_type":"integer","usedInstances":{"1fca6021-48c4-49d3-902d-f6f674c3c2bb":["condition"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Updated_1.current.account_manager","label":"Trigger - Record Updated➛Customer Record➛Account Manager","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"x_2058157_churn_0_customer","column_name":"account_manager","usedInstances":{"bfe71521-ed5c-4253-af9c-2502c16d74ed":["assigned_to"]}}]</label_cache>
+        <master>true</master>
+        <name>High Risk Customer Retention</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="High Risk Customer Retention">4d5f8365c3290f14fadeb3fdd4013117</parent_flow>
+        <remote_trigger_id/>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 13:41:36</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>e1e5c0bdc3ad0f14fadeb3fdd40131ba</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Churn Retention">242fb485c369c714fadeb3fdd4013134</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 13:41:36</sys_updated_on>
+        <type>flow</type>
+        <version>2</version>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=e1e5c0bdc3ad0f14fadeb3fdd40131ba"/>
+    <sys_variable_value action="delete_multiple" query="document_key=e1e5c0bdc3ad0f14fadeb3fdd40131ba"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=e1e5c0bdc3ad0f14fadeb3fdd40131ba"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=e1e5c0bdc3ad0f14fadeb3fdd40131ba^sys_idNOT IN21e5c0bdc3ad0f14fadeb3fdd40131bb"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>e1e5c0bdc3ad0f14fadeb3fdd40131ba</id>
+        <name>High Risk Customer Retention</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 13:41:36</sys_created_on>
+        <sys_id>21e5c0bdc3ad0f14fadeb3fdd40131bb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 13:41:36</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=21e5c0bdc3ad0f14fadeb3fdd40131bb"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=e1e5c0bdc3ad0f14fadeb3fdd40131ba^sys_idNOT IN25e5c0bdc3ad0f14fadeb3fdd40131bd,e5e5c0bdc3ad0f14fadeb3fdd40131cf,ede5c0bdc3ad0f14fadeb3fdd40131e6"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id,uiTypeLabel=Document ID</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="High Risk Customer Retention">e1e5c0bdc3ad0f14fadeb3fdd40131ba</model>
+        <model_id>e1e5c0bdc3ad0f14fadeb3fdd40131ba</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_e1e5c0bdc3ad0f14fadeb3fdd40131ba</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 13:41:36</sys_created_on>
+        <sys_id>25e5c0bdc3ad0f14fadeb3fdd40131bd</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Churn Retention">242fb485c369c714fadeb3fdd4013134</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 13:41:36</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=25e5c0bdc3ad0f14fadeb3fdd40131bd"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>child_label=FDChangeDetails,child_name=FDChangeDetails,child_type=object,child_type_label=Object,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,pwd2droppable=true,uiType=array.object,uiTypeLabel=Array.Object</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>changed_fields</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Changed Fields</label>
+        <mandatory>false</mandatory>
+        <max_length>4000</max_length>
+        <model display_value="High Risk Customer Retention">e1e5c0bdc3ad0f14fadeb3fdd40131ba</model>
+        <model_id>e1e5c0bdc3ad0f14fadeb3fdd40131ba</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_e1e5c0bdc3ad0f14fadeb3fdd40131ba</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 13:41:37</sys_created_on>
+        <sys_id>e5e5c0bdc3ad0f14fadeb3fdd40131cf</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Churn Retention">242fb485c369c714fadeb3fdd4013134</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 13:41:37</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=e5e5c0bdc3ad0f14fadeb3fdd40131cf"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="High Risk Customer Retention">e1e5c0bdc3ad0f14fadeb3fdd40131ba</model>
+        <model_id>e1e5c0bdc3ad0f14fadeb3fdd40131ba</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_e1e5c0bdc3ad0f14fadeb3fdd40131ba</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 13:41:37</sys_created_on>
+        <sys_id>ede5c0bdc3ad0f14fadeb3fdd40131e6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Churn Retention">242fb485c369c714fadeb3fdd4013134</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 13:41:37</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=ede5c0bdc3ad0f14fadeb3fdd40131e6"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=e1e5c0bdc3ad0f14fadeb3fdd40131ba"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=e1e5c0bdc3ad0f14fadeb3fdd40131ba"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=e1e5c0bdc3ad0f14fadeb3fdd40131ba^sys_idNOT INbde504bdc3ad0f14fadeb3fdd4013118"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="High Risk Customer Retention">e1e5c0bdc3ad0f14fadeb3fdd40131ba</flow>
+        <generation_source/>
+        <name>Updated</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 13:41:37</sys_created_on>
+        <sys_id>bde504bdc3ad0f14fadeb3fdd4013118</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 13:41:37</sys_updated_on>
+        <trigger_definition display_value="Updated">bb695e60c31322002841b63b12d3aea5</trigger_definition>
+        <trigger_inputs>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</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_update</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=e1e5c0bdc3ad0f14fadeb3fdd40131ba^sys_idNOT IN75e5c0bdc3ad0f14fadeb3fdd40131fd,b9e5c0bdc3ad0f14fadeb3fdd40131fb"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Create Record">2de05916c31332002841b63b12d3aee1</action_type>
+        <action_type_parent display_value="Create Record">02f0b88cc3c632002841b63b12d3aeff</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>2de05916c31332002841b63b12d3aee1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="High Risk Customer Retention">e1e5c0bdc3ad0f14fadeb3fdd40131ba</flow>
+        <generation_source/>
+        <order>3</order>
+        <parent_ui_id>1fca6021-48c4-49d3-902d-f6f674c3c2bb</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 13:41:37</sys_created_on>
+        <sys_id>75e5c0bdc3ad0f14fadeb3fdd40131fd</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="Churn Retention">242fb485c369c714fadeb3fdd4013134</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 13:41:37</sys_updated_on>
+        <ui_id>bfe71521-ed5c-4253-af9c-2502c16d74ed</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/9VVTW8aMRD9K8jnFdqFQAm3KBGnNpGSlksaLK89gCWvvfUHgSL+e8frXYLSoLZSL3BBnnljv/c8nn3eEynIlIwLyEfXxZgPi+FwkOeDyVVRjodlMRBDBnBFMqJZBYj0rFRAm0VGNkyFGNzSQT6aFKNPlK+D1TSnFjxoL42mjMc/BAvpasV287bmsUP0bjoEX0slLGgyfX7JSM0snuLBkun+XepvOStWgkLo10j6jAa/qz+MfT6t7d2nhLEi8skzAlukLwCJLJlykJGKacG8sTsy9TZgwAITD1rtjoi11B43JBG7dfInHjvJI24JqIxDyh2XtDUshZd3zLMn3Jn7YFsoXxvJwSVPBCxZUP72NJYAD3Xjb1PSyGyrjQqVvk+WkOMG3f1gJDgkAXXUGZm3MpZPa/P62LGcSd1Y0iaV4UwdV8x7K8vgI589AQUVbkQrVtdSr2htzUY2xcil6q8ULvpLZV7xUCdXup9ap4+2sv4M43dNeM6sjCq+4DZYfMiI27lbxZx704Im0h8hMknKWg002RBLuJW1j523gZbuIeseg4D8+mxjFeVbIzX9704eAg/Omwrs95DnQ7Hff6uRPAha9Hmw6Jc/HBZIFFVg0JuzMJTOTWi80mwFFsucR0gqKBYmeLSsXUZx6Oci2UVj86YEXoVa1FYaK/0uhX5/h5dA+R8Hw5/vrxsMMwlKuA8utJsKUKFXHmi64HeToU325m2ynQ7F/5oOxThvfhc0I5K4ix8RJ1+DM8Pi5RevSQKnOwcAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=75e5c0bdc3ad0f14fadeb3fdd40131fd"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Look Up Records">43400a1587003300663ca1bb36cb0b4b</action_type>
+        <action_type_parent display_value="Look Up Records">d1c56ec50b30030085c083eb37673a50</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>43400a1587003300663ca1bb36cb0b4b</compiled_snapshot>
+        <display_text/>
+        <flow display_value="High Risk Customer Retention">e1e5c0bdc3ad0f14fadeb3fdd40131ba</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 13:41:37</sys_created_on>
+        <sys_id>b9e5c0bdc3ad0f14fadeb3fdd40131fb</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="Churn Retention">242fb485c369c714fadeb3fdd4013134</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 13:41:37</sys_updated_on>
+        <ui_id>5fe0dec4-c690-42f9-b4c3-3bdb44b8e34b</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VW227bMAz9lczPRiA3l3Z5K1IUGNAL0HZ96TpBtuVEmGJ7kpxLg/z7KEtyssTNks4FOuzJMEmJh+Q5kp6WHou9gYeSLkIk6J2dItTpINTvdyIShGGnH4Uo7H32fC8lEwqRMhMKq0VOwTQlvKhsREZgipnMOVk8Wg9pqaz1AvZozHgsaOoNnp59LycCdlNUeIPllutQOJyElEPoPeRuPRg8NRDLzwByZCxy/1d26dAZMxFrKB3fo3NF05gChoRwSX1vQtKYqEwsKougJL5N+dowZqmC3TwdPJfsBfJ1TnRcQqGqiBpf9Ytti4w5uSCK3CtRRKoQNtSAldCPZVVm1cianlv4aOWv4190PNmOj+nmgmAF/Y5pQgquhm/LGRyb80TnNAXe5oplMHWvo+dCQu7Kz3gxSW/MLL0K4WMN2Yzn4hXOFRKaTXM9UD0hO67kfpzN7tw0Llla4rJOnkWEV39EKcHCQum+LL0kxgmjPMYs5SzVmWBsmj6U0wlkwBOS5ywd4VxkU1buCrVM2iMOP+2EZzPdCzZK2yTSlbeBWKR9CfaL0vxIBNNduIZtYLGvE45hqc2HZSRYrvCMxSOq1tldVJypGeE/6vyWcdgNqizPW/meXMghJ1Kumw00xT8L3QPTets9XA6qXFKiOIcKptQ2SnOglG10ule2vS2JmkFv8GX3/Dj65DgAguvCrWZkK1y8hsoeHWbmZcTvx8eldrRujMPRu7Ej5Aw1c4TUSXxXgkcpcFdammp/oax3FFCdYo8nvunNH9jf3Xtp9YM1z2DIWFAJLZUb7A8QQrsKCHxjPk4GB2BxMrgm89ZdBaYWoVUCkJSOysZuyuBLZbUa6Damge7H1YAbVu0N5GbW8AX0PjJp/ho42/96Q2uaRVkaM41xUwdSEUU/fStgcdz5HhVSZRMqzP9y+TWHcmiMg3ZUCOigWq12RfOWLY4T2AE1OoENN4usK9y9UbdtV3UbuIdXgyJDH1dm/8hV8043yn6SdcM1n8x2aw3N8QnqnQW9UxyNC5FiBKc5sEWXgk1Fu6K5cxGtcxfRpCZKuE4TDxbvFnyrhPK37slVLtt6cqH/88n1MS8TAMQ4MASbEcqsEGUrpzjicAprhyCptBRs7up5/gW+H4TgyRAAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=b9e5c0bdc3ad0f14fadeb3fdd40131fb"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=e1e5c0bdc3ad0f14fadeb3fdd40131ba"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=e1e5c0bdc3ad0f14fadeb3fdd40131ba^sys_idNOT INb1e5c0bdc3ad0f14fadeb3fdd40131f9"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">a47a5ba9c3690f14fadeb3fdd401311a</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="High Risk Customer Retention">e1e5c0bdc3ad0f14fadeb3fdd40131ba</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 13:41:37</sys_created_on>
+        <sys_id>b1e5c0bdc3ad0f14fadeb3fdd40131f9</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 13:41:37</sys_updated_on>
+        <ui_id>1fca6021-48c4-49d3-902d-f6f674c3c2bb</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Vy27bMBD8FYFn25AtyYh9CxwEKNAmQBPk0gbCiqRsohSp8uFHDf97l3rYRmIgTdNjb+Jwdzkz4kh7or2rvbOP+tpasVRk/u15QIQKGD7viYKKkzmhWjHhhFZkQNYgfcD2+6zkMeM0HdLpLB6mk3I2LFKaDJOCFWlaXPEkLUYL7ZU7HL77OE5YjP1M2FrC7umDY+hKSGZ4R7kGg0wdN2S+f7ElGJ4yg6zMxnFGk8k0mcTx5CodF9OkGE9YAjyd4kAJBZdYujjTekG+29UBss4ItezWn7vWhx7UhgUqk3hA+NZxxTiSKEFaPiAVKAZOmx2ZO+MRMBzYvZK7Y8VKKIfTSKjdWvGLh0lxHCpLjroob3ePy7zztIXLG3CAVDx13nSldKUF5bZ1hPESvHSLc6wtuK8blU2Lg0L23Vr6St21ZpDjgP4VIuItkuB1UBq4d0LKh5XefO1Z3grVuNJtSk1BHlfg0LvCu8BnT7jkFQ7KK6hrdDSvjV6Lphm5VKOlxMWolHqDh4Z7OwIaiI/QWBjdIn7TwE9gRFDxBcdgM94Fm1tqRN1raw4nhwGxO7uQYO1JI5qb//SBYau405a39oSWZtA1HrzmnYzD4HVi8gY4xeZORxpnRQZvqwoFUcs94lthnY1KbSK3EjZaeOt01dB+EZm/GfG+uJQxlOMZHV+OCySX4hK1KXgdmt6B9yRn/EZyOuSPopNl/5Pz4eQEmgVYQfPm74DjwsfrH0bnOUSkPfRoNhUWuT0G7FP/TwobO7xRgp5DG21+BFUn7PAbkW9f+t0GAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=e1e5c0bdc3ad0f14fadeb3fdd40131ba"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=e1e5c0bdc3ad0f14fadeb3fdd40131ba"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>changed_fields</element>
+        <help/>
+        <hint/>
+        <label>Changed Fields</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_e1e5c0bdc3ad0f14fadeb3fdd40131ba</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 13:41:37</sys_created_on>
+        <sys_id>2de5c0bdc3ad0f14fadeb3fdd40131d6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Churn Retention" source="x_2058157_churn_0">242fb485c369c714fadeb3fdd4013134</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Churn Retention">242fb485c369c714fadeb3fdd4013134</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 13:41:37</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_e1e5c0bdc3ad0f14fadeb3fdd40131ba</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 13:41:37</sys_created_on>
+        <sys_id>6de5c0bdc3ad0f14fadeb3fdd40131ed</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Churn Retention" source="x_2058157_churn_0">242fb485c369c714fadeb3fdd4013134</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Churn Retention">242fb485c369c714fadeb3fdd4013134</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 13:41:37</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_e1e5c0bdc3ad0f14fadeb3fdd40131ba</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 13:41:36</sys_created_on>
+        <sys_id>e9e5c0bdc3ad0f14fadeb3fdd40131cb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Churn Retention" source="x_2058157_churn_0">242fb485c369c714fadeb3fdd4013134</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Churn Retention">242fb485c369c714fadeb3fdd4013134</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 13:41:36</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_e1e5c0bdc3ad0f14fadeb3fdd40131ba"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_e1e5c0bdc3ad0f14fadeb3fdd40131ba"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>4d5f8365c3290f14fadeb3fdd4013117</sys_id>
+        <latest_snapshot>e1e5c0bdc3ad0f14fadeb3fdd40131ba</latest_snapshot>
+        <compiler_build>glide-zurich-07-01-2025__patch6-01-16-2026_02-02-2026_1554.zip</compiler_build>
+        <version_record/>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=4d5f8365c3290f14fadeb3fdd4013117^sys_idNOT IN79e504bdc3ad0f14fadeb3fdd4013132"/>
+    <sys_flow_trigger_plan action="INSERT_OR_UPDATE">
+        <binding_strategy>com.snc.process_flow.engine.binding.OncePerRecord</binding_strategy>
+        <plan>{"type":"PlanProxy","persistor":{"@class":".ChunkingPlanPersistor","table":"sys_flow_trigger_plan","id":"79e504bdc3ad0f14fadeb3fdd4013132","name":"plan","plan_signature":null}}</plan>
+        <plan_id>4d5f8365c3290f14fadeb3fdd4013117</plan_id>
+        <snapshot>11b700b1c3ed0f14fadeb3fdd401319e</snapshot>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 13:41:37</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>79e504bdc3ad0f14fadeb3fdd4013132</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 13:41:37</sys_updated_on>
+        <trigger display_value="">75e504bdc3ad0f14fadeb3fdd401312e</trigger>
+    </sys_flow_trigger_plan>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=4d5f8365c3290f14fadeb3fdd4013117"/>
+</record_update>

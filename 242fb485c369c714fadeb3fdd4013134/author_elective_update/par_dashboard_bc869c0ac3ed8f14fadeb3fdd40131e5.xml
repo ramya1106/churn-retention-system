@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard">
+    <par_dashboard action="DELETE">
+        <active>true</active>
+        <base_dashboard/>
+        <certified>false</certified>
+        <description/>
+        <experience/>
+        <grid>48</grid>
+        <name>Churn Retention Dashboard</name>
+        <sys_class_name>par_dashboard</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-19 09:32:41</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>bc869c0ac3ed8f14fadeb3fdd40131e5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Churn Retention Dashboard</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Churn Retention" source="x_2058157_churn_0">242fb485c369c714fadeb3fdd4013134</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Churn Retention">242fb485c369c714fadeb3fdd4013134</sys_scope>
+        <sys_update_name>par_dashboard_bc869c0ac3ed8f14fadeb3fdd40131e5</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-19 09:32:41</sys_updated_on>
+        <sys_ux_app_config/>
+        <sys_ux_app_route/>
+        <sys_ux_macroponent/>
+        <sys_ux_screen/>
+        <sys_ux_screen_type/>
+    </par_dashboard>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Churn Retention">242fb485c369c714fadeb3fdd4013134</application>
+        <file_path/>
+        <instance_id>7b3ec28c3b7ce6d0a36804e0b5e45a6e</instance_id>
+        <instance_name>dev316302</instance_name>
+        <name>par_dashboard_bc869c0ac3ed8f14fadeb3fdd40131e5</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard"><par_dashboard action="INSERT_OR_UPDATE"><active>true</active><base_dashboard/><certified>false</certified><description/><experience/><grid>48</grid><name>Churn Retention Dashboard</name><sys_class_name>par_dashboard</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-06-19 09:32:41</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>bc869c0ac3ed8f14fadeb3fdd40131e5</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Churn Retention Dashboard</sys_name><sys_overrides/><sys_package display_value="Churn Retention" source="x_2058157_churn_0">242fb485c369c714fadeb3fdd4013134</sys_package><sys_policy/><sys_scope display_value="Churn Retention">242fb485c369c714fadeb3fdd4013134</sys_scope><sys_update_name>par_dashboard_bc869c0ac3ed8f14fadeb3fdd40131e5</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-06-19 09:32:41</sys_updated_on><sys_ux_app_config/><sys_ux_app_route/><sys_ux_macroponent/><sys_ux_screen/><sys_ux_screen_type/></par_dashboard></record_update>]]></payload>
+        <payload_hash>1223853760</payload_hash>
+        <record_name>Churn Retention Dashboard</record_name>
+        <reverted_from/>
+        <source>242ff485c369c714fadeb3fdd40131e4</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-19 09:32:41</sys_created_on>
+        <sys_id>b086944ac3ed8f14fadeb3fdd401317d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19edf39b3950000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-19 09:32:41</sys_updated_on>
+        <type>PAR Dashboard</type>
+        <update_guid>7086944acced8f14631b2383ff6df27c</update_guid>
+        <update_guid_history>7086944acced8f14631b2383ff6df27c:1223853760</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Churn Retention Dashboard">7bd6d44ac3ed8f14fadeb3fdd40131d4</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-19 09:34:15</sys_created_on>
+        <sys_db_object display_value="" name="par_dashboard">par_dashboard</sys_db_object>
+        <sys_id>623b10f15275409da164bdcd3bdede69</sys_id>
+        <sys_metadata>bc869c0ac3ed8f14fadeb3fdd40131e5</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Churn Retention Dashboard</sys_name>
+        <sys_package display_value="Churn Retention" source="x_2058157_churn_0">242fb485c369c714fadeb3fdd4013134</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Churn Retention">242fb485c369c714fadeb3fdd4013134</sys_scope>
+        <sys_scope_delete display_value="">595bf518dabc4cb0b441c2e8dac7ced1</sys_scope_delete>
+        <sys_update_name>par_dashboard_bc869c0ac3ed8f14fadeb3fdd40131e5</sys_update_name>
+        <sys_update_version display_value="par_dashboard_bc869c0ac3ed8f14fadeb3fdd40131e5">b086944ac3ed8f14fadeb3fdd401317d</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-19 09:34:15</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="622c1e19c3e18b14fadeb3fdd4013171" extends="task" label="Retention Action" max_length="40" name="x_2058157_churn_0_retention_action" type="collection">
+        <element label="Customer" max_length="32" name="customer" reference="x_2058157_churn_0_customer" type="reference"/>
+        <element choice="1" label="Outcome" max_length="40" name="outcome" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Pending" sequence="0" value="pending"/>
+                <element inactive_on_update="false" label="Failed" sequence="2" value="failed"/>
+                <element inactive_on_update="false" label="Successful" sequence="1" value="successful"/>
+            </choice>
+        </element>
+        <element choice="1" label="Action Type" max_length="40" name="action_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Call" sequence="1" value="call"/>
+                <element inactive_on_update="false" label="Upgrade" sequence="3" value="upgrade"/>
+                <element inactive_on_update="false" label="Email" sequence="2" value="email"/>
+                <element inactive_on_update="false" label="Discount" sequence="0" value="discount"/>
+            </choice>
+        </element>
+    </element>
+</database>

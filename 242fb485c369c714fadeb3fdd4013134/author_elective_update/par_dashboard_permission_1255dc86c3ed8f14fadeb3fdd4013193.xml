@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_permission">
+    <par_dashboard_permission action="DELETE">
+        <can_read>true</can_read>
+        <can_share>true</can_share>
+        <can_write>true</can_write>
+        <dashboard display_value="Churn Retention Dashboard">9a551886c3ed8f14fadeb3fdd40131a7</dashboard>
+        <group/>
+        <owner>true</owner>
+        <role/>
+        <sys_class_name>par_dashboard_permission</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-19 09:27:35</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>1255dc86c3ed8f14fadeb3fdd4013193</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>9a551886c3ed8f14fadeb3fdd40131a7</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Churn Retention" source="x_2058157_churn_0">242fb485c369c714fadeb3fdd4013134</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Churn Retention">242fb485c369c714fadeb3fdd4013134</sys_scope>
+        <sys_update_name>par_dashboard_permission_1255dc86c3ed8f14fadeb3fdd4013193</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-19 09:27:35</sys_updated_on>
+        <user display_value="System Administrator">6816f79cc0a8016401c5a33be04be441</user>
+    </par_dashboard_permission>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Churn Retention">242fb485c369c714fadeb3fdd4013134</application>
+        <file_path/>
+        <instance_id>7b3ec28c3b7ce6d0a36804e0b5e45a6e</instance_id>
+        <instance_name>dev316302</instance_name>
+        <name>par_dashboard_permission_1255dc86c3ed8f14fadeb3fdd4013193</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_permission"><par_dashboard_permission action="INSERT_OR_UPDATE"><can_read>true</can_read><can_share>true</can_share><can_write>true</can_write><dashboard display_value="Churn Retention Dashboard">9a551886c3ed8f14fadeb3fdd40131a7</dashboard><group/><owner>true</owner><role/><sys_class_name>par_dashboard_permission</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-06-19 09:27:35</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>1255dc86c3ed8f14fadeb3fdd4013193</sys_id><sys_mod_count>0</sys_mod_count><sys_name>9a551886c3ed8f14fadeb3fdd40131a7</sys_name><sys_overrides/><sys_package display_value="Churn Retention" source="x_2058157_churn_0">242fb485c369c714fadeb3fdd4013134</sys_package><sys_policy/><sys_scope display_value="Churn Retention">242fb485c369c714fadeb3fdd4013134</sys_scope><sys_update_name>par_dashboard_permission_1255dc86c3ed8f14fadeb3fdd4013193</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-06-19 09:27:35</sys_updated_on><user display_value="System Administrator">6816f79cc0a8016401c5a33be04be441</user></par_dashboard_permission></record_update>]]></payload>
+        <payload_hash>-1681547856</payload_hash>
+        <record_name>9a551886c3ed8f14fadeb3fdd40131a7</record_name>
+        <reverted_from/>
+        <source>242ff485c369c714fadeb3fdd40131e4</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-19 09:27:35</sys_created_on>
+        <sys_id>9e55dc86c3ed8f14fadeb3fdd4013199</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19edf3509e80000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-19 09:27:35</sys_updated_on>
+        <type>PAR Dashboard Permission</type>
+        <update_guid>5e55dc8626ed8f1422e8a64b76688998</update_guid>
+        <update_guid_history>5e55dc8626ed8f1422e8a64b76688998:-1681547856</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="">a105e946c369cf14fadeb3fdd40131ad</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-19 15:15:41</sys_created_on>
+        <sys_db_object display_value="" name="par_dashboard_permission">par_dashboard_permission</sys_db_object>
+        <sys_id>2741dcb6d2fa48c49203bb03a436eb41</sys_id>
+        <sys_metadata>1255dc86c3ed8f14fadeb3fdd4013193</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>9a551886c3ed8f14fadeb3fdd40131a7</sys_name>
+        <sys_package display_value="Churn Retention" source="x_2058157_churn_0">242fb485c369c714fadeb3fdd4013134</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Churn Retention">242fb485c369c714fadeb3fdd4013134</sys_scope>
+        <sys_scope_delete display_value="">595bf518dabc4cb0b441c2e8dac7ced1</sys_scope_delete>
+        <sys_update_name>par_dashboard_permission_1255dc86c3ed8f14fadeb3fdd4013193</sys_update_name>
+        <sys_update_version display_value="par_dashboard_permission_1255dc86c3ed8f14fadeb3fdd4013193">9e55dc86c3ed8f14fadeb3fdd4013199</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-19 15:15:41</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

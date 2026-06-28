@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="Phone Services" section_id="6236f55dc3ad4b14fadeb3fdd401317e" sys_domain="global" table="x_2058157_churn_0_customer" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>phone_service</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-17 08:35:26</sys_created_on>
+            <sys_id>7236f55dc3ad4b14fadeb3fdd40131f5</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Phone Services" display_value="Phone Services" name="x_2058157_churn_0_customer" sys_domain="global" view="Default view">6236f55dc3ad4b14fadeb3fdd401317e</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-17 08:35:26</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-17 08:35:26</sys_created_on>
+            <sys_id>fe36f55dc3ad4b14fadeb3fdd40131f5</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Phone Services" display_value="Phone Services" name="x_2058157_churn_0_customer" sys_domain="global" view="Default view">6236f55dc3ad4b14fadeb3fdd401317e</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-17 08:35:26</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>multiple_lines</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-17 08:35:26</sys_created_on>
+            <sys_id>7e36f55dc3ad4b14fadeb3fdd40131f6</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Phone Services" display_value="Phone Services" name="x_2058157_churn_0_customer" sys_domain="global" view="Default view">6236f55dc3ad4b14fadeb3fdd401317e</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-17 08:35:26</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption>Phone Services</caption>
+            <header>false</header>
+            <name>x_2058157_churn_0_customer</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-17 08:35:25</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>6236f55dc3ad4b14fadeb3fdd401317e</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_2058157_churn_0_customer</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Churn Retention" source="x_2058157_churn_0">242fb485c369c714fadeb3fdd4013134</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Churn Retention">242fb485c369c714fadeb3fdd4013134</sys_scope>
+            <sys_update_name>sys_ui_section_6236f55dc3ad4b14fadeb3fdd401317e</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-17 08:35:25</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+</record_update>

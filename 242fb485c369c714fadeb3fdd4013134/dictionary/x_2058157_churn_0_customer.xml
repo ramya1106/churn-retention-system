@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="c6120649c3610b14fadeb3fdd401316a" label="Customer" max_length="40" name="x_2058157_churn_0_customer" type="collection">
+        <element attributes="edge_encryption_enabled=true" choice="1" label="Partner" mandatory="true" max_length="40" name="partner" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="No" sequence="1" value="No"/>
+                <element inactive_on_update="false" label="Yes" sequence="0" value="Yes"/>
+            </choice>
+        </element>
+        <element choice="1" label="Risk Level" max_length="40" name="risk_level" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Low" sequence="0" value="Low"/>
+                <element inactive_on_update="false" label="High" sequence="2" value="High"/>
+                <element inactive_on_update="false" label="Medium" sequence="1" value="Medium"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" label="Contract" mandatory="true" max_length="40" name="contract" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Month-to-month" sequence="0" value="Month-to-month"/>
+                <element inactive_on_update="false" label="One year" sequence="1" value="One year"/>
+                <element inactive_on_update="false" label="Two year" sequence="2" value="Two year"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" choice="1" label="Senior Citizen" mandatory="true" max_length="40" name="senior_citizen" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="0" sequence="0" value="0"/>
+                <element inactive_on_update="false" label="1" sequence="1" value="1"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" label="Device Protection" mandatory="true" max_length="40" name="device_protection" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="No internet service" sequence="2" value="No internet service"/>
+                <element inactive_on_update="false" label="Yes" sequence="0" value="Yes"/>
+                <element inactive_on_update="false" label="No" sequence="1" value="No"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" label="Streaming Movies" mandatory="true" max_length="40" name="streaming_movies" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="No" sequence="1" value="No"/>
+                <element inactive_on_update="false" label="Yes" sequence="0" value="Yes"/>
+                <element inactive_on_update="false" label="No internet service" sequence="2" value="No internet service"/>
+            </choice>
+        </element>
+        <element choice="1" label="Status" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Churned" sequence="2" value="churned"/>
+                <element inactive_on_update="false" label="Active" sequence="0" value="active"/>
+                <element inactive_on_update="false" label="Retained" sequence="3" value="retained"/>
+                <element inactive_on_update="false" label="At Risk" sequence="1" value="at_risk"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" choice="1" label="Phone Service" mandatory="true" max_length="40" name="phone_service" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="No" sequence="1" value="No"/>
+                <element inactive_on_update="false" label="Yes" sequence="0" value="Yes"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" label="Paperless Billing" mandatory="true" max_length="40" name="paperless_billing" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Yes" sequence="0" value="Yes"/>
+                <element inactive_on_update="false" label="No" sequence="1" value="No"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" label="Tech Support" mandatory="true" max_length="40" name="tech_support" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Yes" sequence="0" value="Yes"/>
+                <element inactive_on_update="false" label="No" sequence="1" value="No"/>
+                <element inactive_on_update="false" label="No internet service" sequence="2" value="No internet service"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" label="Payment Method" mandatory="true" max_length="40" name="payment_method" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Bank transfer (automatic)" sequence="2" value="Bank transfer (automatic)"/>
+                <element inactive_on_update="false" label="Mailed check" sequence="1" value="Mailed check"/>
+                <element inactive_on_update="false" label="Electronic check" sequence="0" value="Electronic check"/>
+                <element inactive_on_update="false" label="Credit card (automatic)" sequence="3" value="Credit card (automatic)"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" label="Streaming TV" mandatory="true" max_length="40" name="streaming_tv" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="No internet service" sequence="2" value="No internet service"/>
+                <element inactive_on_update="false" label="Yes" sequence="0" value="Yes"/>
+                <element inactive_on_update="false" label="No" sequence="1" value="No"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" choice="1" label="Internet Service" mandatory="true" max_length="40" name="internet_service" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="No" sequence="2" value="No"/>
+                <element inactive_on_update="false" label="Fiber optic" sequence="1" value="Fiber optic"/>
+                <element inactive_on_update="false" label="DSL" sequence="0" value="DSL"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" choice="1" label="Dependents" mandatory="true" max_length="40" name="dependents" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Yes" sequence="1" value="Yes"/>
+                <element inactive_on_update="false" label="No" sequence="0" value="No"/>
+            </choice>
+        </element>
+        <element label="Tenure" mandatory="true" max_length="40" name="tenure" type="integer"/>
+        <element attributes="edge_encryption_enabled=true" choice="3" label="Gender" mandatory="true" max_length="40" name="gender" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Male" sequence="1" value="Male"/>
+                <element inactive_on_update="false" label="Female" sequence="0" value="Female"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" label="Customer ID" mandatory="true" max_length="40" name="customer_id" type="string"/>
+        <element label="Total Charges" mandatory="true" max_length="38" name="total_charges" type="decimal"/>
+        <element attributes="edge_encryption_enabled=true" choice="1" label="Churn" max_length="40" name="churn" read_only="true" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Yes" sequence="1" value="Yes"/>
+                <element inactive_on_update="false" label="No" sequence="0" value="No"/>
+            </choice>
+        </element>
+        <element label="Monthly Charges" mandatory="true" max_length="38" name="monthly_charges" type="decimal"/>
+        <element attributes="edge_encryption_enabled=true" label="Online Security" mandatory="true" max_length="40" name="online_security" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Yes" sequence="0" value="Yes"/>
+                <element inactive_on_update="false" label="No" sequence="1" value="No"/>
+                <element inactive_on_update="false" label="No internet service" sequence="2" value="No internet service"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" choice="1" label="Multiple Lines" mandatory="true" max_length="40" name="multiple_lines" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Yes" sequence="1" value="Yes"/>
+                <element inactive_on_update="false" label="No" sequence="0" value="No"/>
+                <element inactive_on_update="false" label="No phone service" sequence="2" value="No phone service"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" label="Online Backup" mandatory="true" max_length="40" name="online_backup" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="No" sequence="1" value="No"/>
+                <element inactive_on_update="false" label="Yes" sequence="0" value="Yes"/>
+                <element inactive_on_update="false" label="No internet service" sequence="2" value="No internet service"/>
+            </choice>
+        </element>
+        <element label="Churn Risk Score" max_length="40" name="churn_risk_score" type="integer"/>
+        <element label="Account Manager" max_length="40" name="account_manager" reference="sys_user" type="reference"/>
+    </element>
+</database>
